@@ -1,25 +1,30 @@
 # Muhammed Salih P V — Portfolio
 
-A minimal Swiss Bento-grid developer portfolio built with **React**, **Vite**, and **Tailwind CSS**.
+Minimal Swiss Bento-grid developer portfolio built with **React**, **Vite**, and **Tailwind CSS**, showcasing my full-stack and AI projects, achievements, and resume.
 
-## Quick Start
+**Live Site:** [salih-pv.vercel.app](https://salih-pv.vercel.app)
 
-```bash
-npm install
-npm run dev
-```
+![Portfolio Preview](./public/og-image.png)
 
-Open `http://localhost:5173` in your browser.
+## Highlights
 
-## Updating Your Portfolio
+- **Swiss Bento Layout:** Responsive 3-column dashboard designed for clean visual hierarchy and zero clutter.
+- **Data-Driven Architecture:** All projects, expertise tags, metrics, and achievements are decoupled into a single `src/data/portfolio.js` module.
+- **Interactive Modals:** Case-study breakdowns, hackathon/DSA milestones, and an in-browser resume view with direct PDF download.
+- **Production Optimized:** Compiled Tailwind CSS, custom vector favicon, and OpenGraph social preview metadata.
 
-All content is centralized in **`src/data/portfolio.js`**:
-- **Add or edit projects:** Update the `PROJECTS` array (including `githubUrl` and `liveUrl`).
-- **Update skills / stats / achievements:** Edit `EXPERTISE`, `STATS`, or `ACHIEVEMENTS`.
-- **Replace your photo or resume:** Overwrite `public/profile.jpg` or `public/resume.pdf`.
+## Tech Stack
 
-## Deploying to Vercel
+- **Frontend:** React 18, Vite, Tailwind CSS
+- **Icons:** Lucide React
+- **Deployment:** Vercel (CI/CD via GitHub)
 
-1. Push this folder to a new GitHub repository.
-2. Go to [vercel.com](https://vercel.com), click **Add New Project**, and import your repository.
-3. Vercel automatically detects **Vite** (`npm run build`, output directory `dist`). Click **Deploy**.
+## Project Structure
+
+```text
+├── public/                 # Static assets (profile photo, resume PDF, favicon, OG card)
+└── src/
+    ├── components/         # Modular UI components (BentoGrid, ProjectsSection, Modals, etc.)
+    ├── data/portfolio.js   # Centralized content and project metadata
+    ├── App.jsx             # Root layout and modal state
+    └── index.css           # Tailwind directives and custom utility styles
