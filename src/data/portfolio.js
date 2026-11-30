@@ -55,8 +55,8 @@ export const PROJECTS = [
       'Integrated a plain-language Read Aloud accessibility workflow using the Web Speech API and Guardian Oversight.',
     ],
     tech: ['Next.js 14', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Web Speech API', 'n8n'],
-    githubUrl: 'https://github.com/Salih-pv',
-    liveUrl: '',
+    githubUrl: 'https://github.com/Salih-pv/UniNotes',
+    liveUrl: 'https://your-uninotes-url.onrender.com',
     thumbTheme: 'periwinkle',
   },
   {
